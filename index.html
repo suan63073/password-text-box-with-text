@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Text Wait Test</title>
+</head>
+<body>
+
+<h3>Password textbox will appear after 3 seconds</h3>
+
+<input type="password" id="pwdBox" value="" style="display:none;" />
+
+<script>
+  var testData = "Secret@123"; // replace with ${test-data}
+
+  setTimeout(function() {
+    var pwd = document.getElementById("pwdBox");
+    pwd.style.display = "block";   // show password field
+    pwd.value = testData;          // set text/value
+  }, 3000);
+</script>
+
+</body>
+</html>
